@@ -34,6 +34,7 @@ window.AHP_CONFIG = {
     'hitech': { url: 'studies/hitech.txt', title: 'HiTeach 國小教師關鍵因素' },
     'kinder-youtube': { url: 'studies/kinder-youtube.txt', title: '幼兒園教師運用 YouTube 影片教學' },
     'kinder-parents': { url: 'studies/kinder-parents.txt', title: '幼兒園親師溝通管道' },
+    'ai-kinder': { url: 'studies/ai-kinder.txt', title: '生成式AI輔助教保服務' },    
     'integrated-edu': { url: 'studies/integrated-edu.txt', title: '資訊融入雙語教學工具' }
   },
   groupingRules: {},
