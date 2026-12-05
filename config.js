@@ -32,7 +32,7 @@ window.AHP_CONFIG = {
     'smt': { url: 'studies/smt.txt', title: 'SMT 生產效率' },
     'auto-parts': { url: 'studies/auto-parts.txt', title: '汽車零件重要客戶' },
     'hitech': { url: 'studies/hitech.txt', title: 'HiTeach 國小教師關鍵因素' },
-    'hitech': { url: 'studies/kinder-youtube.txt', title: '幼兒園教師運用 YouTube 影片教學' },
+    'kinder-youtube': { url: 'studies/kinder-youtube.txt', title: '幼兒園教師運用 YouTube 影片教學' },
     'integrated-edu': { url: 'studies/integrated-edu.txt', title: '資訊融入雙語教學工具' }
   },
   groupingRules: {},
