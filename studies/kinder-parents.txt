@@ -4,7 +4,7 @@
 研究標題：幼兒園親師溝通管道對親師關係建立之關鍵因子與選擇偏好
 研究副標題：層級分析法（AHP）問卷
 後台密碼：123456
-Apps Script 網址：https://script.google.com/macros/s/AKfycbxkYp3Eeu-SiTPD8UpkSPVXHUUOOkGJ_etYhntEFQW9TRdcu7JAmor4OYd4v5pDLua8/exec
+Apps Script 網址：
 主要分組：身分
 分組選項：家長, 教師
 相依修正：關
