@@ -33,6 +33,7 @@ window.AHP_CONFIG = {
     'auto-parts': { url: 'studies/auto-parts.txt', title: '汽車零件重要客戶' },
     'hitech': { url: 'studies/hitech.txt', title: 'HiTeach 國小教師關鍵因素' },
     'kinder-youtube': { url: 'studies/kinder-youtube.txt', title: '幼兒園教師運用 YouTube 影片教學' },
+    'kinder-parents': { url: 'studies/kinder-parents.txt', title: '幼兒園親師溝通管道' },
     'integrated-edu': { url: 'studies/integrated-edu.txt', title: '資訊融入雙語教學工具' }
   },
   groupingRules: {},
