@@ -4,7 +4,7 @@
 研究標題：生成式AI輔助教保服務人員教學設計應用現況
 研究副標題：層級分析法（AHP）問卷
 後台密碼：123456
-Apps Script 網址：https://script.google.com/macros/s/AKfycbxkYp3Eeu-SiTPD8UpkSPVXHUUOOkGJ_etYhntEFQW9TRdcu7JAmor4OYd4v5pDLua8/exec
+Apps Script 網址：
 主要分組：任教年齡層
 分組選項：2歲、3-6歲
 相依修正：關
