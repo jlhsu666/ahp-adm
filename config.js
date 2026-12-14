@@ -36,6 +36,7 @@ window.AHP_CONFIG = {
     'kinder-parents': { url: 'studies/kinder-parents.txt', title: '幼兒園親師溝通管道' },
     'ai-kinder': { url: 'studies/ai-kinder.txt', title: '生成式AI輔助教保服務' },
     'ai-special': { url: 'studies/ai-special.txt', title: '生成式AI輔助資源班教學' },
+    'digi-video': { url: 'studies/digi-video.txt', title: '數位影音平台之關鍵因素' },
     'integrated-edu': { url: 'studies/integrated-edu.txt', title: '資訊融入雙語教學工具' }
   },
   groupingRules: {},
