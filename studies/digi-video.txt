@@ -6,7 +6,7 @@
 研究標題：應用AHP探討家長選擇幼兒數位影音平台之關鍵因素
 研究副標題：層級分析法（AHP）問卷
 後台密碼：123456
-Apps Script 網址：
+Apps Script 網址：https://script.google.com/macros/s/AKfycbxVkYsRWh35h1tMClYScl0quMGmkkJj0nORd8zv7KnIb48qTURhFAzDOw5NOFDNicoV4w/exec
 主要分組：性別
 分組選項：男性, 女性
 相依修正：關
